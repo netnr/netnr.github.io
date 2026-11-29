@@ -64,6 +64,8 @@
 
 听从安排，保留意见
 
+没有坏的国家/民族，只有坏的人
+
 ### Deploy Matrix
 https://netnr.github.io
 &nbsp; https://netnr.web.app

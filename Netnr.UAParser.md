@@ -11,9 +11,11 @@ var osModel = uap.GetOS();
 var botModel = uap.GetBot();
 ```
 
-预编译性能翻一倍，但：多占约 80MB 内存，首次解析耗时约 10s
-// UAParsers.PreCompile();
-// var uap = new UAParsers(userAgent); // 首次解析耗时较长
+预编译性能翻一倍，但：多占约 80MB 内存，首次解析耗时约 10s  
+// UAParsers.PreCompile();  
+// var uap = new UAParsers(userAgent); // 首次解析耗时较长  
+
+> 实际使用中需要自己增加查询结果缓存，对大量日志解析能指数级提高性能。
 
 ### 附
 正则：<https://github.com/matomo-org/device-detector>  
