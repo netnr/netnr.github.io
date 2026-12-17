@@ -1,4 +1,3 @@
 - [netnr](README.md)
 - [Netnr.Login](Netnr.Login.md)
-- [Netnr.DataX](Netnr.DataX.md)
 - [resume](resume.md)

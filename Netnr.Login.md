@@ -127,9 +127,9 @@ v5 版本全面重写，不兼容以前，调用方法更简单简洁
 修改 字段 PublicUserResult.`Intro` 为 `Bio`  
 
 ### 使用
-v4 旧版本使用示例 `Netnr.Sample/Controllers/LoginController.cs`
+v4 旧版本示例存档 `Netnr.Admin/p_assets/asset.Debug.LoginV4.cs`（当前 Netnr.Login 为 v5，默认不编译）
 
-极简调用，详情参考 `Netnr.Sample/Controllers/AccountController.cs`
+极简调用与回调调试，详情参考 `Netnr.Admin/p_assets/asset.Debug.Login.cs`
 ```csharp
 // 初始化配置，推荐使用 LoginTo.InitConfig 方法读取配置
 
